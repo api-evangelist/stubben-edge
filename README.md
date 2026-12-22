@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Stubben Edge is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Stubben Edge provides a cloud‑based marketplace platform that connects insurance and financial services providers with brokers, retailers and other intermediaries. Their solution simplifies product access, commission management and onboarding through a single, scalable platform, enabling partners to white‑label the service and focus on client relationships rather than paperwork. The company emphasizes speed, smarter insights and higher earnings for users of its ecosystem.
+
+**Areas:** Marketplace · APIs · Insurance · Savings · Investment · Brokers · Financial Services
+
+## Stubben Edge on APIs.io
+
+Everything profiled for Stubben Edge is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stubben-edge/](https://apis.io/providers/stubben-edge/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Stubben Edge Credit Notes API](https://apis.io/apis/stubben-edge/stubben-edge-credit-notes-api/) — The Credit Notes API from Stubben Edge, for credit notes.
+- [Stubben Edge Entities API](https://apis.io/apis/stubben-edge/stubben-edge-entities-api/) — The Entities API from Stubben Edge, for entities.
+- [Stubben Edge Entity Bank Accounts API](https://apis.io/apis/stubben-edge/stubben-edge-entity-bank-accounts-api/) — The Entity Bank Accounts API from Stubben Edge, for entity bank accounts.
+- [Stubben Edge Finance Document Generator API](https://apis.io/apis/stubben-edge/stubben-edge-finance-document-generator-api-api/) — The Finance Document Generator API API from Stubben Edge, for finance document generator api.
+- [Stubben Edge Health API](https://apis.io/apis/stubben-edge/stubben-edge-health-api/) — The Health API from Stubben Edge, for health.
+- [Stubben Edge Invoices API](https://apis.io/apis/stubben-edge/stubben-edge-invoices-api/) — The Invoices API from Stubben Edge, for invoices.
+- [Stubben Edge Statements API](https://apis.io/apis/stubben-edge/stubben-edge-statements-api/) — The Statements API from Stubben Edge, for statements.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Stubben Edge Agentic Access](https://apis.io/agentic-access/stubben-edge/stubben-edge-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreditNoteCreate](https://apis.io/schemas/stubben-edge/stubben-edge-credit-note-create/)
+- [CreditNoteRead](https://apis.io/schemas/stubben-edge/stubben-edge-credit-note-read/)
+- [EntityBankAccountCreate](https://apis.io/schemas/stubben-edge/stubben-edge-entity-bank-account-create/)
+- [EntityBankAccountRead](https://apis.io/schemas/stubben-edge/stubben-edge-entity-bank-account-read/)
+- [InvoiceCreate](https://apis.io/schemas/stubben-edge/stubben-edge-invoice-create/)
+- [InvoiceRead](https://apis.io/schemas/stubben-edge/stubben-edge-invoice-read/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stubben Edge Context](https://apis.io/jsonld/stubben-edge/stubben-edge-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Stubben Edge API Rules](https://apis.io/rules/stubben-edge/stubben-edge-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Stubben Edge Authentication](https://apis.io/security/stubben-edge/stubben-edge-authentication/)
+- [Stubben Edge Domain Security](https://apis.io/security/stubben-edge/stubben-edge-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Stubben Edge Plans Pricing](https://apis.io/plans/stubben-edge/stubben-edge-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.stubbenedge.com/)
+- [Pricing](https://www.stubbenedge.com/style-guide/sections/pricing)
+- [Support](https://www.stubbenedge.com/support)
+- [Terms of service](https://www.stubbenedge.com/terms-conditions)
+- [Privacy policy](https://www.stubbenedge.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 46.6** — developing · rubric 0.30.0 · scored 2026-12-22
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 64.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 23.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 37.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 16.7** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stubben-edge/](https://apis.io/providers/stubben-edge/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Stubben Edge: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stubben-edge/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
